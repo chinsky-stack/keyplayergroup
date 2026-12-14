@@ -3,97 +3,925 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Key Player Group</title>
-  <meta name="description" content="Key Player Group LLC is a veteran-owned company in West Palm Beach. Federal and commercial work. Just getting started.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23080a0c'/%3E%3Cpath d='M7 23V9h3.4l5.6 8.2L21.6 9H25v14h-2.6V13.4L17.2 23h-2.4l-5.2-9.6V23z' fill='%23d6b25e'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <title>Key Player Group | Mission-Ready Support</title>
+  <meta name="description" content="Key Player Group LLC is an American veteran-owned company supporting government, commercial, and technology missions from Florida with expansion into Alaska and Ohio.">
+  <link rel="canonical" href="https://keyplayergroup.com/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Key Player Group">
+  <meta property="og:title" content="Key Player Group | Mission-Ready Support">
+  <meta property="og:description" content="Key Player Group LLC is an American veteran-owned company supporting government, commercial, and technology missions.">
+  <meta property="og:url" content="https://keyplayergroup.com/">
+  <meta property="og:image" content="https://keyplayergroup.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Key Player Group — Mission-ready. People-first.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Key Player Group | Mission-Ready Support">
+  <meta name="twitter:description" content="Key Player Group LLC is an American veteran-owned company supporting government, commercial, and technology missions.">
+  <meta name="twitter:image" content="https://keyplayergroup.com/og-image.png">
+  <meta name="theme-color" content="#10150f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2310150f'/%3E%3Cpath d='M7 7h4v7l6-7h5l-7 8 8 10h-5l-7-9v9H7z' fill='%23d5c59b'/%3E%3C/svg%3E">
   <style>
-    :root { --bg:#080a0c; --bg2:#101418; --ink:#f4f1ea; --muted:#a7b0b8; --gold:#d6b25e; --line:rgba(244,241,234,.14); }
-    * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    body { margin:0; background:var(--bg); color:var(--ink); font-family:Barlow,sans-serif; font-size:18px; line-height:1.5; }
-    a { color:inherit; }
-    nav { display:flex; justify-content:space-between; align-items:center; padding:18px 6vw; border-bottom:1px solid var(--line); position:sticky; top:0; background:rgba(8,10,12,.92); backdrop-filter:blur(8px); z-index:5; }
-    .brand { display:flex; align-items:center; gap:12px; text-decoration:none; font-family:"Barlow Condensed",sans-serif; letter-spacing:.18em; font-weight:700; font-size:18px; }
-    nav .links a { margin-left:26px; text-decoration:none; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
-    .hero { min-height:82vh; padding:12vh 6vw 8vh; display:grid; grid-template-columns:1.45fr .7fr; gap:40px; align-items:end; border-bottom:1px solid var(--line); background:radial-gradient(900px 420px at 85% 0%, rgba(214,178,94,.12), transparent 60%); }
-    .kicker { color:var(--gold); letter-spacing:.28em; text-transform:uppercase; font-size:12px; font-weight:600; margin:0 0 18px; }
-    h1 { font-family:"Barlow Condensed",sans-serif; font-weight:700; font-size:clamp(56px,8vw,104px); line-height:.86; letter-spacing:-.02em; margin:0 0 22px; text-transform:uppercase; }
-    .lede { max-width:36rem; color:#d5dbe0; font-size:20px; margin:0 0 28px; }
-    .btn { display:inline-block; text-decoration:none; background:var(--gold); color:#111; padding:14px 18px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; font-size:13px; }
-    .plate { border:1px solid var(--line); padding:22px; background:var(--bg2); }
-    .plate p { margin:0 0 16px; font-size:15px; }
-    .plate strong { display:block; color:var(--gold); font-size:11px; letter-spacing:.16em; text-transform:uppercase; margin-bottom:4px; }
-    section { padding:78px 6vw; }
-    h2 { font-family:"Barlow Condensed",sans-serif; font-size:clamp(36px,5vw,60px); line-height:.92; text-transform:uppercase; margin:0 0 14px; }
-    .sub { color:var(--muted); max-width:40rem; margin:0 0 34px; }
-    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
-    .card { background:var(--bg2); border-top:3px solid var(--gold); padding:22px; }
-    .card h3 { margin:0 0 8px; font-family:"Barlow Condensed",sans-serif; font-size:28px; letter-spacing:.04em; text-transform:uppercase; }
-    .card p { margin:0; color:#d5dbe0; }
-    footer { padding:26px 6vw 40px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; display:flex; justify-content:space-between; gap:16px; }
-    @media (max-width:860px) { .hero,.grid { grid-template-columns:1fr; } nav .links { display:none; } footer { flex-direction:column; } }
+    :root {
+      --night: #0b0e0b;
+      --panel: #121812;
+      --panel-2: #182018;
+      --ink: #f2efe5;
+      --muted: #a9b0a2;
+      --field: #8fa66d;
+      --field-dark: #667b55;
+      --sand: #d5c59b;
+      --signal: #f29b38;
+      --line: rgba(213, 197, 155, .18);
+      --max: 1240px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--night);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 18px;
+      line-height: 1.5;
+      overflow-x: clip;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: .24;
+      background-image:
+        linear-gradient(rgba(143,166,109,.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(143,166,109,.07) 1px, transparent 1px);
+      background-size: 44px 44px;
+      mask-image: linear-gradient(to bottom, black, transparent 78%);
+      z-index: -1;
+    }
+
+    a { color: inherit; }
+    button { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    :focus-visible { outline: 3px solid #ffbf69; outline-offset: 4px; }
+    .skip-link { position: fixed; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+    .skip-link:focus { left: 16px; top: 16px; z-index: 1000; width: auto; height: auto; margin: 0; padding: 12px 16px; overflow: visible; clip: auto; background: #fff; color: #000; font-weight: 800; text-decoration: none; }
+    .sr-only { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0,0,0,0) !important; white-space: nowrap !important; border: 0 !important; }
+    .shell { width: min(var(--max), calc(100% - 12vw)); margin-inline: auto; }
+    .mono { letter-spacing: .16em; text-transform: uppercase; font-size: 12px; font-weight: 700; }
+
+    .topline {
+      background: var(--field);
+      color: #0a0d09;
+      overflow: hidden;
+      white-space: nowrap;
+      font: 700 11px/34px Inter, ui-sans-serif, system-ui, sans-serif;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    .ticker { display: inline-block; min-width: 100%; }
+    .ticker span { margin-right: 42px; }
+    .ticker span::before { content: "◆"; font-size: 8px; margin-right: 12px; }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid var(--line);
+      background: rgba(11, 14, 11, .9);
+      backdrop-filter: blur(12px);
+    }
+    .nav-inner { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .brand { display: flex; align-items: center; gap: 13px; text-decoration: none; }
+    .brand-mark {
+      width: 38px;
+      aspect-ratio: 1;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--sand);
+      color: var(--sand);
+      font: 800 19px/1 "Arial Narrow", "Roboto Condensed", sans-serif;
+      position: relative;
+    }
+    .brand-mark::after { content: ""; position: absolute; inset: 4px; border: 1px solid var(--field-dark); }
+    .brand-name { font: 700 17px/1 "Arial Narrow", "Roboto Condensed", sans-serif; letter-spacing: .2em; }
+    .brand-name small { display: block; margin-top: 6px; color: var(--muted); font: 600 12px/1.25 Inter, ui-sans-serif, system-ui, sans-serif; letter-spacing: .12em; }
+    .links { display: flex; align-items: center; gap: 26px; }
+    .links a { color: var(--muted); text-decoration: none; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+    .links a:hover { color: var(--sand); }
+    .domain-pill { border: 1px solid var(--field-dark); padding: 9px 12px; color: var(--sand) !important; }
+
+    .hero {
+      min-height: calc(100vh - 106px);
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(300px, .65fr);
+      gap: clamp(36px, 7vw, 96px);
+      align-items: center;
+      padding-block: clamp(80px, 12vh, 130px);
+      position: relative;
+    }
+    .hero::after {
+      content: "01";
+      position: absolute;
+      right: -3vw;
+      bottom: 0;
+      color: rgba(213,197,155,.035);
+      font: 800 clamp(180px, 30vw, 420px)/.75 "Arial Narrow", "Roboto Condensed", sans-serif;
+      pointer-events: none;
+    }
+    .eyebrow { display: flex; align-items: center; gap: 12px; margin: 0 0 24px; color: var(--field); }
+    .eyebrow::before { content: ""; width: 34px; height: 2px; background: var(--signal); }
+    h1, h2, h3 { font-family: "Arial Narrow", "Roboto Condensed", sans-serif; text-transform: uppercase; overflow-wrap: anywhere; }
+    h1 { margin: 0 0 26px; font-size: clamp(66px, 9.3vw, 126px); line-height: .95; letter-spacing: -.025em; }
+    h1 .outline { display: block; color: var(--sand); }
+    .lede { max-width: 660px; margin: 0 0 34px; color: #d6dbd1; font-size: clamp(18px, 2vw, 22px); }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      min-height: 50px;
+      padding: 0 18px;
+      border: 1px solid var(--sand);
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      transition: .2s ease;
+    }
+    .btn.primary { background: var(--sand); color: #0c100c; }
+    .btn::after { content: "→"; font-size: 17px; transition: transform .2s ease; }
+    .btn:hover { transform: translateY(-2px); box-shadow: 5px 5px 0 var(--field-dark); }
+    .btn:hover::after { transform: translateX(4px); }
+
+    .ops-card {
+      position: relative;
+      border: 1px solid var(--line);
+      background: linear-gradient(145deg, rgba(24,32,24,.96), rgba(14,18,14,.96));
+      padding: 28px;
+      box-shadow: 18px 18px 0 rgba(78,95,63,.13);
+    }
+    .ops-card::before, .ops-card::after { content: ""; position: absolute; width: 16px; height: 16px; }
+    .ops-card::before { top: -1px; left: -1px; border-top: 2px solid var(--signal); border-left: 2px solid var(--signal); }
+    .ops-card::after { right: -1px; bottom: -1px; border-right: 2px solid var(--signal); border-bottom: 2px solid var(--signal); }
+    .ops-head { display: flex; justify-content: space-between; gap: 20px; border-bottom: 1px solid var(--line); padding-bottom: 17px; margin-bottom: 8px; }
+    .ops-head strong { font: 700 28px/1 "Arial Narrow", "Roboto Condensed", sans-serif; text-transform: uppercase; }
+    .pulse { display: inline-flex; align-items: center; gap: 7px; color: var(--field); }
+    .pulse::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--field); box-shadow: 0 0 0 6px rgba(143,166,109,.1); }
+    .datum { display: grid; grid-template-columns: 92px 1fr; gap: 12px; padding: 15px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+    .datum:last-child { border: 0; padding-bottom: 0; }
+    .datum dt { color: #bac2b3; font-size: 10px; font-weight: 700; letter-spacing: .17em; text-transform: uppercase; }
+    .datum dd { margin: 0; color: #e1e5dc; }
+
+    section { padding-block: clamp(76px, 10vw, 120px); border-top: 1px solid var(--line); }
+    .section-head { display: grid; grid-template-columns: .75fr 1.25fr; gap: 60px; align-items: end; margin-bottom: 44px; }
+    .section-head h2 { margin: 0; font-size: clamp(48px, 7vw, 82px); line-height: .85; letter-spacing: -.01em; }
+    .section-head p { max-width: 610px; margin: 0; color: var(--muted); }
+    .kicker { color: var(--field); margin: 0 0 14px; }
+
+    .mission-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+    .mission {
+      min-height: 310px;
+      padding: 28px;
+      background: var(--panel);
+      position: relative;
+      overflow: hidden;
+      transition: background .25s ease;
+    }
+    .mission:hover { background: var(--panel-2); }
+    .mission-number { color: var(--signal); font: 700 12px/1 Inter, ui-sans-serif, system-ui, sans-serif; letter-spacing: .18em; }
+    .mission h3 { margin: 84px 0 10px; font-size: 34px; letter-spacing: .02em; }
+    .mission p { margin: 0; color: #c9d0c5; font-size: 16px; }
+    .mission .arrow { position: absolute; right: 24px; top: 22px; color: var(--field-dark); font-size: 34px; transform: rotate(-45deg); transition: .25s ease; }
+    .mission:hover .arrow { color: var(--sand); transform: rotate(0); }
+
+    .method { background: var(--sand); color: #10140f; }
+    .method .kicker { color: #3e4e32; }
+    .method .section-head p { color: #384136; }
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid rgba(16,20,15,.35); }
+    .step { padding: 26px 24px 12px 0; position: relative; }
+    .step::before { content: ""; position: absolute; top: -5px; left: 0; width: 9px; height: 9px; background: #10140f; transform: rotate(45deg); }
+    .step strong { display: block; margin-bottom: 10px; font: 800 28px/1 "Arial Narrow", "Roboto Condensed", sans-serif; text-transform: uppercase; }
+    .step p { margin: 0; max-width: 230px; font-size: 15px; }
+
+    .principal { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center; }
+    .insignia {
+      min-height: 410px;
+      border: 1px solid var(--line);
+      display: grid;
+      place-items: center;
+      position: relative;
+      background: radial-gradient(circle at center, rgba(143,166,109,.14), transparent 52%);
+    }
+    .kpg-insignia { width: min(74%, 330px); overflow: visible; filter: drop-shadow(0 0 24px rgba(143,166,109,.17)); }
+    .orbit { transform-origin: 150px 150px; }
+    .insignia[data-motion] .orbit { animation: orbit 18s linear infinite; }
+    .insignia[data-motion] .orbit.reverse { animation-direction: reverse; animation-duration: 25s; }
+    .insignia[data-motion="paused"] .orbit { animation-play-state: paused; }
+    @keyframes orbit { to { transform: rotate(360deg); } }
+    .motion-toggle { position: absolute; top: 14px; right: 14px; z-index: 1; min-height: 44px; padding: 8px 12px; border: 1px solid var(--sand); background: #111610; color: var(--ink); font: 700 12px/1.2 Inter, ui-sans-serif, system-ui, sans-serif; cursor: pointer; }
+    .motion-toggle[hidden] { display: none; }
+    .insignia-note { position: absolute; left: 18px; right: 18px; bottom: 18px; text-align: center; color: #bac2b3; font-size: 12px; line-height: 1.35; letter-spacing: .06em; text-transform: uppercase; }
+    .coord { position: absolute; color: #bac2b3; font: 600 10px/1 Inter, ui-sans-serif, system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; }
+    .coord.tl { top: 18px; left: 18px; }
+    .coord.br { right: 18px; bottom: 18px; }
+    .principal-copy h2 { margin: 0 0 20px; font-size: clamp(54px, 7vw, 84px); line-height: .86; }
+    .principal-copy p { max-width: 580px; color: #c9d0c5; }
+    .facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+    .fact { border: 1px solid var(--field-dark); padding: 8px 10px; color: var(--sand); font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+
+    .contact { text-align: center; overflow: hidden; position: relative; }
+    .contact h2 { margin: 0 auto 20px; max-width: 900px; font-size: clamp(64px, 10vw, 126px); line-height: .95; }
+    .contact p { color: var(--muted); }
+    .contact .actions { justify-content: center; margin-top: 30px; }
+    .url { margin-top: 34px; color: var(--sand) !important; font: 700 clamp(18px, 2.5vw, 28px)/1 "Arial Narrow", "Roboto Condensed", sans-serif; letter-spacing: .14em; text-transform: uppercase; }
+
+    footer { border-top: 1px solid var(--line); padding-block: 26px 38px; color: var(--muted); font-size: 12px; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 22px; flex-wrap: wrap; }
+    .legal-links { display: flex; flex-wrap: wrap; gap: 14px; width: 100%; padding-top: 18px; border-top: 1px solid var(--line); }
+    .legal-links button, .legal-links a { min-height: 44px; display:inline-flex; align-items:center; padding: 0; border: 0; background: none; color: var(--sand); text-decoration: underline; cursor: pointer; }
+    .legal-note { width: 100%; color: #bac2b3; max-width: 980px; }
+
+    [data-reveal] { opacity: 1; transform: none; }
+
+    .mission-console { margin-top: 24px; border: 1px solid var(--line); background: var(--panel); display: grid; grid-template-columns: 220px 1fr; }
+    .console-tabs { padding: 18px; border-right: 1px solid var(--line); display: grid; gap: 8px; align-content: start; }
+    .console-tab { min-height: 48px; border: 1px solid var(--field-dark); background: transparent; color: var(--ink); text-align: left; padding: 0 14px; cursor: pointer; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
+    .console-tab[aria-selected="true"] { background: var(--sand); color: var(--night); }
+    .console-readout { padding: 28px; min-height: 190px; }
+    .console-readout h3 { margin: 0 0 10px; font-size: 34px; }
+    .console-readout p { color: #d0d6cc; max-width: 720px; }
+    .console-code { color: var(--signal); font-size: 11px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+
+    .catalog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .catalog-card { border: 1px solid var(--line); background: var(--panel); padding: 26px; }
+    .catalog-card h3 { margin: 0 0 16px; font-size: 30px; }
+    .catalog-card ul { margin: 0; padding: 0; list-style: none; }
+    .catalog-card li { position: relative; padding: 9px 0 9px 20px; border-top: 1px solid var(--line); color: #d1d7cc; font-size: 15px; }
+    .catalog-card li::before { content: "+"; position: absolute; left: 0; color: var(--signal); font-weight: 900; }
+    .scope-note { margin-top: 22px; padding: 16px 18px; border-left: 3px solid var(--signal); background: rgba(242,155,56,.08); color: #d7ddd2; font-size: 14px; }
+
+    .reading-room { background: #0f140f; }
+    .resource-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .resource-card { border: 1px solid var(--line); padding: 24px; background: var(--panel); }
+    .resource-card h3 { margin: 0 0 8px; font-size: 27px; }
+    .resource-card p { color: #cdd3c8; font-size: 15px; }
+    .resource-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .resource-links a { min-height: 44px; display: inline-flex; align-items: center; padding: 0 12px; border: 1px solid var(--field-dark); color: var(--sand); text-decoration: none; font-size: 12px; font-weight: 800; }
+    .resource-links a:hover { border-color: var(--sand); background: rgba(213,197,155,.07); }
+    .independence-note { margin-top: 24px; color: #bac2b3; font-size: 13px; }
+
+    .cookie-banner { position: fixed; z-index: 100; left: 18px; right: 18px; bottom: 18px; max-width: 960px; margin-inline: auto; padding: 20px; border: 1px solid var(--sand); background: #111610; box-shadow: 0 16px 50px rgba(0,0,0,.55); }
+    .cookie-banner[hidden] { display: none; }
+    .cookie-banner h2 { margin: 0 0 8px; font-size: 28px; }
+    .cookie-banner p { margin: 0; color: #d6dbd1; font-size: 15px; }
+    .cookie-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .choice-btn { min-height: 48px; padding: 0 16px; border: 1px solid var(--sand); background: transparent; color: var(--ink); cursor: pointer; font-weight: 800; }
+    .choice-btn.primary { background: var(--sand); color: var(--night); }
+    .choice-btn:hover { box-shadow: 4px 4px 0 var(--field-dark); }
+
+    dialog { width: min(760px, calc(100% - 32px)); max-height: min(82vh, 820px); padding: 0; border: 1px solid var(--sand); background: #111610; color: var(--ink); box-shadow: 0 24px 80px rgba(0,0,0,.75); }
+    dialog::backdrop { background: rgba(0,0,0,.78); backdrop-filter: blur(3px); }
+    .dialog-head { position: sticky; top: 0; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 18px 22px; background: #171e16; border-bottom: 1px solid var(--line); }
+    .dialog-head h2 { margin: 0; font-size: 30px; }
+    .close-dialog { min-width: 44px; min-height: 44px; border: 1px solid var(--field-dark); background: transparent; color: var(--ink); cursor: pointer; font-size: 24px; }
+    .dialog-body { padding: 22px; overflow: auto; }
+    .dialog-body h3 { margin: 24px 0 6px; font-size: 22px; }
+    .dialog-body p, .dialog-body li { color: #d1d7cc; font-size: 15px; }
+    .dialog-body a { color: var(--sand); }
+    .effective { color: var(--field) !important; font-size: 12px !important; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    .preference { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--line); }
+    .preference label { font-weight: 800; }
+    .preference small { display: block; color: #bac2b3; margin-top: 4px; }
+    .switch { width: 48px; height: 26px; accent-color: var(--field); }
+    .dialog-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .status-message { min-height: 24px; margin-top: 12px; color: var(--field); font-weight: 700; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+      [data-reveal] { opacity: 1; transform: none; }
+      .insignia[data-motion] .orbit { animation: none !important; }
+    }
+
+    @media (max-width: 900px) {
+      .shell { width: min(100% - 40px, var(--max)); }
+      .nav-inner { padding-block: 12px; flex-wrap: wrap; }
+      .links { flex-wrap: wrap; gap: 8px 16px; }
+      .hero, .section-head, .principal { grid-template-columns: 1fr; }
+      .hero { padding-top: 78px; }
+      .ops-card { max-width: 620px; }
+      .section-head { gap: 20px; }
+      .mission-grid { grid-template-columns: 1fr; }
+      .mission { min-height: 240px; }
+      .mission h3 { margin-top: 50px; }
+      .steps { grid-template-columns: 1fr 1fr; gap: 20px; }
+      .mission-console { grid-template-columns: 1fr; }
+      .console-tabs { grid-template-columns: repeat(3, 1fr); border-right: 0; border-bottom: 1px solid var(--line); }
+      .catalog-grid { grid-template-columns: 1fr; }
+      .resource-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 560px) {
+      body { font-size: 16px; }
+      .brand-name small { display: none; }
+      .domain-pill { display: none; }
+      .links a { font-size: 13px; }
+      h1 { font-size: clamp(58px, 20vw, 86px); }
+      .hero { min-height: auto; }
+      .ops-card { padding: 22px; }
+      .steps { grid-template-columns: 1fr; }
+      .insignia { min-height: 320px; }
+      .contact h2 { font-size: 64px; }
+      .btn { width: 100%; justify-content: space-between; }
+      .console-tabs { grid-template-columns: 1fr; }
+      .cookie-actions .choice-btn { width: 100%; }
+      .preference { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="topline" aria-hidden="true">
+    <div class="ticker">
+      <span>Veteran-owned</span><span>American-built</span><span>Florida · Alaska · Ohio</span><span>Government + commercial</span><span>Innovation-ready</span>
+      <span>Veteran-owned</span><span>American-built</span><span>Florida · Alaska · Ohio</span><span>Government + commercial</span><span>Innovation-ready</span>
+    </div>
+  </div>
+
   <nav>
-    <a class="brand" href="#top">
-      <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#d6b25e"/><path d="M7 23V9h3.4l5.6 8.2L21.6 9H25v14h-2.6V13.4L17.2 23h-2.4l-5.2-9.6V23z" fill="#080a0c"/></svg>
-      KEY PLAYER GROUP
-    </a>
-    <div class="links">
-      <a href="#work">Work</a>
-      <a href="#contact">Contact</a>
+    <div class="shell nav-inner">
+      <a class="brand" href="#top" aria-label="Key Player Group home">
+        <span class="brand-mark">K</span>
+        <span class="brand-name">Key Player Group<small>Mission support / KPG-01</small></span>
+      </a>
+      <div class="links">
+        <a href="#capabilities">Capabilities</a>
+        <a href="#mission-areas">Mission areas</a>
+        <a href="#reading-room">Reading room</a>
+        <a href="feedback.html">Feedback</a>
+        <a class="domain-pill" href="https://keyplayergroup.com">keyplayergroup.com</a>
+      </div>
     </div>
   </nav>
 
-  <header class="hero" id="top">
-    <div>
-      <p class="kicker">Veteran-owned · West Palm Beach · Now forming</p>
-      <h1>The right people.<br>On the job.</h1>
-      <p class="lede">Key Player Group is a new veteran-owned company. Federal and commercial work. Straight talk, a clean record, and no claim we have not earned.</p>
-      <a class="btn" href="#contact">Start a conversation</a>
-    </div>
-    <aside class="plate">
-      <p><strong>Principal</strong>Jaquaris D. Brown, Chief Executive Officer. U.S. Air Force veteran.</p>
-      <p><strong>Company</strong>Key Player Group LLC. Florida. Formed 2026.</p>
-      <p><strong>Status</strong>Standing up. SAM.gov registration and veteran-business certification in process. Not claimed until issued.</p>
-    </aside>
-  </header>
+  <main id="main-content" tabindex="-1">
+    <header class="shell hero" id="top">
+      <div data-reveal>
+        <p class="eyebrow mono">Veteran-owned / American-built</p>
+        <h1>Mission-ready.<span class="outline">People-first.</span></h1>
+        <p class="lede">Key Player Group combines military discipline, private-sector velocity, and direct leadership for government, commercial, and technology missions.</p>
+        <div class="actions">
+          <a class="btn primary" href="#contact">Open a channel</a>
+          <a class="btn" href="#capabilities">View capabilities</a>
+        </div>
+      </div>
 
-  <section id="work">
-    <p class="kicker">What we take on</p>
-    <h2>Early work. Clear scope.</h2>
-    <p class="sub">We are at the start. The first engagements are the ones we can do well, and say so.</p>
-    <div class="grid">
-      <article class="card">
-        <h3>Federal</h3>
-        <p>Support for government buyers and primes. Registration, proposals, and the paperwork a new vendor is expected to have in order.</p>
-      </article>
-      <article class="card">
-        <h3>Commercial</h3>
-        <p>Professional services for companies that want a small team, a named principal, and a direct answer.</p>
-      </article>
-      <article class="card">
-        <h3>Build</h3>
-        <p>The company is being stood up in public. Capabilities will be added as they are real. Photographs later. No stock theater now.</p>
-      </article>
-    </div>
-  </section>
+      <aside class="ops-card" data-reveal aria-label="Company operations brief">
+        <div class="ops-head">
+          <strong>Ops brief</strong>
+          <span class="pulse mono">Active</span>
+        </div>
+        <dl>
+          <div class="datum"><dt>Principal</dt><dd>Jaquaris D. Brown<br>Chief Executive Officer</dd></div>
+          <div class="datum"><dt>Profile</dt><dd>U.S. Air Force veteran<br>Named, accountable leadership</dd></div>
+          <div class="datum"><dt>Company</dt><dd>Key Player Group LLC<br>American-owned / Veteran-led</dd></div>
+          <div class="datum"><dt>Reach</dt><dd>Florida · Alaska · Ohio<br>Multi-state mission support</dd></div>
+        </dl>
+      </aside>
+    </header>
 
-  <section id="contact">
-    <p class="kicker">Contact</p>
-    <h2>Write to the principal.</h2>
-    <p class="sub">West Palm Beach, Florida.</p>
-    <p><a class="btn" href="mailto:jaquarisbrown@gmail.com?subject=Key%20Player%20Group">jaquarisbrown@gmail.com</a></p>
-    <p class="sub">info@keyplayergroup.com when the domain mailbox is on.</p>
-  </section>
+    <section id="capabilities">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="kicker mono">01 / Capabilities</p>
+            <h2>Built for the first move.</h2>
+          </div>
+          <p>We bring disciplined execution, clear communication, and accountable leadership to defined government, commercial, and technology missions.</p>
+        </div>
+
+        <div class="mission-grid" data-reveal>
+          <article class="mission">
+            <span class="mission-number">MISSION / 01</span><span class="arrow">→</span>
+            <h3>Federal readiness</h3>
+            <p>Acquisition research, proposal coordination, partner support, and disciplined documentation for government buyers and prime contractors.</p>
+          </article>
+          <article class="mission">
+            <span class="mission-number">MISSION / 02</span><span class="arrow">→</span>
+            <h3>Commercial + tech</h3>
+            <p>Focused support for organizations that value speed, innovation, clear scope, and a direct line to accountable leadership.</p>
+          </article>
+          <article class="mission">
+            <span class="mission-number">MISSION / 03</span><span class="arrow">→</span>
+            <h3>Partner execution</h3>
+            <p>Responsive support for teaming partners who value honest capacity, organized follow-through, and low-friction communication.</p>
+          </article>
+        </div>
+
+        <div class="mission-console" data-reveal>
+          <div class="console-tabs" role="tablist" aria-label="Explore mission approaches">
+            <button class="console-tab" id="tab-government" type="button" role="tab" aria-selected="true" aria-controls="mission-readout" data-mission="government">Government</button>
+            <button class="console-tab" id="tab-commercial" type="button" role="tab" aria-selected="false" aria-controls="mission-readout" tabindex="-1" data-mission="commercial">Commercial</button>
+            <button class="console-tab" id="tab-technology" type="button" role="tab" aria-selected="false" aria-controls="mission-readout" tabindex="-1" data-mission="technology">Technology</button>
+          </div>
+          <div class="console-readout" id="mission-readout" role="tabpanel" tabindex="0" aria-labelledby="tab-government">
+            <span class="console-code">Active profile / Government</span>
+            <h3>Readiness before rhetoric.</h3>
+            <p>Organized vendor documentation, proposal coordination, responsive communication, and a clear chain of accountability for buyers and prime contractors.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mission-areas">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="kicker mono">02 / Mission areas</p>
+            <h2>Specific work. Readable scope.</h2>
+          </div>
+          <p>Our mission areas are organized around federal readiness, operational delivery, responsible technology adoption, and dependable partner support.</p>
+        </div>
+        <div class="catalog-grid" data-reveal>
+          <article class="catalog-card">
+            <h3>Government readiness</h3>
+            <ul>
+              <li>Federal opportunity monitoring and acquisition-calendar support</li>
+              <li>Agency, market, NAICS, PSC, and competitor research</li>
+              <li>Capability statements and buyer-ready company profiles</li>
+              <li>Solicitation intake and bid/no-bid organization</li>
+              <li>Compliance matrices, document control, and deadline tracking</li>
+              <li>Proposal schedules, color-team logistics, and submission packaging</li>
+              <li>Subcontractor documentation and teaming coordination</li>
+              <li>Post-award file organization, invoicing support, and closeout packages</li>
+            </ul>
+          </article>
+          <article class="catalog-card">
+            <h3>Operations + delivery</h3>
+            <ul>
+              <li>Project intake, work breakdowns, owners, and decision logs</li>
+              <li>Standard operating procedures and repeatable checklists</li>
+              <li>Vendor onboarding, due diligence, and documentation follow-up</li>
+              <li>Meeting cadence, action registers, and executive status briefs</li>
+              <li>Quality-control reviews and clean customer handoffs</li>
+              <li>Risk, issue, dependency, and change tracking</li>
+              <li>Field-to-office coordination and records organization</li>
+              <li>Multi-state rollout planning across Florida, Alaska, and Ohio</li>
+            </ul>
+          </article>
+          <article class="catalog-card">
+            <h3>Technology + AI</h3>
+            <ul>
+              <li>Workflow discovery and responsible automation planning</li>
+              <li>AI use-case inventories and human-approval checkpoints</li>
+              <li>Data-handling maps, access reviews, and retention questions</li>
+              <li>NIST CSF 2.0 and AI RMF readiness documentation support</li>
+              <li>Vendor comparison, pilot coordination, and evaluation records</li>
+              <li>Prompt, output, and decision-log operating procedures</li>
+              <li>Technology adoption briefs for nontechnical decision-makers</li>
+              <li>Training coordination and acceptable-use policy support</li>
+            </ul>
+          </article>
+        </div>
+        <p class="scope-note"><strong>Engagement standard:</strong> Capabilities are tailored to client requirements through clear written scopes, accountable ownership, and defined deliverables. Regulated or licensed services are performed only where authorized and applicable.</p>
+      </div>
+    </section>
+
+    <section class="reading-room" id="reading-room">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="kicker mono">03 / Reading room</p>
+            <h2>Read the primary sources.</h2>
+          </div>
+          <p>Independent official resources for federal contracting, American priorities, cybersecurity, AI, space, and frontier technology. External links open the source organization's site.</p>
+        </div>
+        <div class="resource-grid" data-reveal>
+          <article class="resource-card">
+            <h3>America First + national priorities</h3>
+            <p>Official White House policy pages covering America First priorities, American AI leadership, innovation, infrastructure, security, and national resilience.</p>
+            <div class="resource-links">
+              <a href="https://www.whitehouse.gov/briefings-statements/2025/01/president-trumps-america-first-priorities/" target="_blank" rel="noopener noreferrer">America First priorities ↗</a>
+              <a href="https://www.whitehouse.gov/releases/2025/07/white-house-unveils-americas-ai-action-plan/" target="_blank" rel="noopener noreferrer">America's AI Action Plan ↗</a>
+              <a href="https://www.whitehouse.gov/ostp/" target="_blank" rel="noopener noreferrer">White House OSTP ↗</a>
+            </div>
+          </article>
+          <article class="resource-card">
+            <h3>Federal small-business readiness</h3>
+            <p>Official starting points for entity registration, Unique Entity ID information, federal contracting readiness, and government opportunities.</p>
+            <div class="resource-links">
+              <a href="https://sam.gov/entity-registration" target="_blank" rel="noopener noreferrer">SAM.gov registration ↗</a>
+              <a href="https://www.sba.gov/counseling/get-started/" target="_blank" rel="noopener noreferrer">SBA contracting guide ↗</a>
+              <a href="https://www.apexaccelerators.us/" target="_blank" rel="noopener noreferrer">APEX Accelerators ↗</a>
+            </div>
+          </article>
+          <article class="resource-card">
+            <h3>Security + responsible AI</h3>
+            <p>Voluntary NIST frameworks for organizing cybersecurity and AI risk-management outcomes across organizations of different sizes.</p>
+            <div class="resource-links">
+              <a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener noreferrer">NIST CSF 2.0 ↗</a>
+              <a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener noreferrer">NIST AI RMF ↗</a>
+              <a href="https://airc.nist.gov/" target="_blank" rel="noopener noreferrer">NIST AI Resource Center ↗</a>
+            </div>
+          </article>
+          <article class="resource-card">
+            <h3>Frontier builders</h3>
+            <p>Direct links to organizations associated with frontier AI and space innovation. These links are for independent reading and do not imply a relationship or endorsement.</p>
+            <div class="resource-links">
+              <a href="https://openai.com/index/built-to-benefit-everyone-our-plan/" target="_blank" rel="noopener noreferrer">OpenAI: broad benefit ↗</a>
+              <a href="https://x.ai/" target="_blank" rel="noopener noreferrer">xAI ↗</a>
+              <a href="https://www.spacex.com/" target="_blank" rel="noopener noreferrer">SpaceX ↗</a>
+              <a href="https://www.manufacturing.gov/" target="_blank" rel="noopener noreferrer">Manufacturing USA ↗</a>
+            </div>
+          </article>
+        </div>
+        <p class="independence-note">Key Player Group LLC is independent. It is not affiliated with or endorsed by the White House, President Donald J. Trump, Elon Musk, Sam Altman, OpenAI, xAI, SpaceX, NIST, SBA, SAM.gov, or any linked organization. Links are provided for public education and research.</p>
+      </div>
+    </section>
+
+    <section class="method">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="kicker mono">04 / Operating method</p>
+            <h2>Clear orders. Clean handoff.</h2>
+          </div>
+          <p>Good work should not feel mysterious. Our operating rhythm is direct, visible, and built around accountable delivery.</p>
+        </div>
+        <div class="steps" data-reveal>
+          <div class="step"><strong>Brief</strong><p>Define the mission, constraints, owner, and expected result.</p></div>
+          <div class="step"><strong>Plan</strong><p>Set the route, checkpoints, documentation, and communications.</p></div>
+          <div class="step"><strong>Execute</strong><p>Do the work, surface risks early, and keep the objective in view.</p></div>
+          <div class="step"><strong>Report</strong><p>Close the loop with a clean handoff and an honest status.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="principal">
+      <div class="shell principal">
+        <div class="insignia" data-reveal>
+          <span class="coord tl">FL / AK / OH</span>
+          <span class="coord br">UNIT / KPG-01</span>
+          <button class="motion-toggle" id="logo-motion-toggle" type="button" aria-controls="kpg-animated-mark" hidden>Pause logo motion</button>
+          <svg class="kpg-insignia" id="kpg-animated-mark" viewBox="0 0 300 300" role="img" aria-labelledby="insignia-title insignia-desc">
+            <title id="insignia-title">Original Key Player Group aerospace mission mark</title>
+            <desc id="insignia-desc">A custom circular orbital design surrounding the letters KPG. It is not a United States military emblem.</desc>
+            <circle cx="150" cy="150" r="112" fill="none" stroke="#4e5f3f" stroke-width="2"/>
+            <circle cx="150" cy="150" r="88" fill="none" stroke="#d5c59b" stroke-width="1" stroke-dasharray="4 8"/>
+            <g class="orbit">
+              <ellipse cx="150" cy="150" rx="128" ry="45" fill="none" stroke="#8fa66d" stroke-width="2" transform="rotate(-22 150 150)"/>
+              <circle cx="260" cy="102" r="6" fill="#f29b38"/>
+            </g>
+            <g class="orbit reverse">
+              <ellipse cx="150" cy="150" rx="122" ry="38" fill="none" stroke="#d5c59b" stroke-width="1.5" transform="rotate(58 150 150)"/>
+              <circle cx="97" cy="42" r="4" fill="#8fa66d"/>
+            </g>
+            <path d="M150 72 183 132 171 203 150 229 129 203 117 132Z" fill="#151d15" stroke="#d5c59b" stroke-width="3"/>
+            <path d="m150 93 15 43-15 18-15-18Z" fill="#8fa66d"/>
+            <text x="150" y="190" text-anchor="middle" fill="#f2efe5" font-size="32" font-weight="800" font-family="Arial, sans-serif" letter-spacing="3">KPG</text>
+          </svg>
+          <span class="insignia-note">Original KPG aerospace mark · no government or military affiliation</span>
+        </div>
+        <div class="principal-copy" data-reveal>
+          <p class="kicker mono">05 / Named leadership</p>
+          <h2>Leadership with ownership.</h2>
+          <p><strong>Jaquaris D. Brown</strong> leads Key Player Group as Chief Executive Officer. The company is veteran-owned, multi-state, and built around military discipline, American innovation, and direct executive accountability.</p>
+          <p>Clients and partners get a named principal, decisive communication, disciplined follow-through, and a team focused on the mission.</p>
+          <div class="facts">
+            <span class="fact">U.S. Air Force veteran</span>
+            <span class="fact">Florida</span>
+            <span class="fact">Alaska</span>
+            <span class="fact">Ohio</span>
+            <span class="fact">American-owned</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="shell" data-reveal>
+        <p class="kicker mono">06 / Feedback</p>
+        <h2>Ready when the mission is real.</h2>
+        <p>Questions, ideas, corrections, and mission-fit feedback are welcome through the privacy-conscious feedback page.</p>
+        <div class="actions">
+          <a class="btn primary" href="feedback.html">Open feedback page</a>
+          <a class="btn" href="https://keyplayergroup.com">Visit the domain</a>
+        </div>
+        <p class="url">keyplayergroup.com</p>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    <div>© 2026 Key Player Group LLC</div>
-    <div>West Palm Beach, Florida · keyplayergroup.com</div>
+    <div class="shell footer-inner">
+      <div>© 2026 Key Player Group LLC</div>
+      <div>Florida · Alaska · Ohio</div>
+      <div>keyplayergroup.com</div>
+      <div class="legal-links" aria-label="Legal and accessibility links">
+        <a href="legal.html#privacy">Privacy</a>
+        <a href="legal.html#terms">Terms</a>
+        <a href="legal.html#accessibility">Accessibility</a>
+        <a href="legal.html#privacy" data-open-dialog="cookie-dialog">Cookie settings</a>
+        <a href="legal.html#privacy" id="do-not-sell">Do not sell or share my personal information</a>
+      </div>
+      <p class="legal-note">Key Player Group LLC is a private company. References to military experience are biographical only. The company is not affiliated with, sponsored by, or endorsed by the U.S. Department of Defense, the U.S. Air Force, the U.S. Space Force, or any other government agency.</p>
+    </div>
   </footer>
+
+  <section class="cookie-banner" id="cookie-banner" aria-labelledby="cookie-title" aria-describedby="cookie-description" hidden>
+    <h2 id="cookie-title">Your privacy controls</h2>
+    <p id="cookie-description">This site uses local storage for your privacy choices. No optional analytics, advertising, or marketing tracking is currently installed. Saved choices do not authorize future tracking without an updated notice and choice.</p>
+    <div class="cookie-actions">
+      <button class="choice-btn primary" type="button" id="accept-all">Accept optional</button>
+      <button class="choice-btn" type="button" id="reject-all">Reject optional</button>
+      <button class="choice-btn" type="button" data-open-dialog="cookie-dialog">Customize</button>
+    </div>
+  </section>
+
+  <dialog id="privacy-dialog" aria-labelledby="privacy-title">
+    <div class="dialog-head"><h2 id="privacy-title">Privacy notice</h2><button class="close-dialog" type="button" aria-label="Close privacy notice">×</button></div>
+    <div class="dialog-body">
+      <p class="effective">Last revised October 3, 2026 · <a href="legal.html#privacy">Full standalone notice</a></p>
+      <p>Key Player Group LLC respects your privacy. This notice explains the information that may be processed when you use this website or contact us.</p>
+      <h3>Information processed</h3>
+      <ul>
+        <li><strong>Information you provide:</strong> If you use the feedback page, we receive the form fields you choose to submit, which may include a name or alias, optional reply address, organization, topic, and message.</li>
+        <li><strong>Basic technical records:</strong> The feedback service processes the source IP address, submission time, and page address for delivery and abuse prevention. Our hosting provider may process IP address, browser type, device information, timestamps, requested pages, and security logs.</li>
+        <li><strong>Privacy preferences:</strong> This site stores your cookie-category choices in your browser's local storage.</li>
+      </ul>
+      <h3>How information is used</h3>
+      <p>We use information to respond to inquiries, operate and secure the website, prevent abuse, maintain business records, and comply with applicable law. When active, the feedback service sends the submitted fields through Resend, an email-delivery provider, to our business inbox. The source IP is used for abuse checks but is not included in the email message.</p>
+      <h3>Cookies and tracking</h3>
+      <p>This website does not currently load advertising trackers, analytics trackers, social-media pixels, or third-party web fonts. Optional categories remain off by default.</p>
+      <h3>Sale, sharing, and targeted advertising</h3>
+      <p>We do not currently sell personal information or share it for cross-context behavioral advertising. You may use the “Do not sell or share” control at any time; it also disables marketing preferences.</p>
+      <h3>Retention and security</h3>
+      <p>Inquiry messages remain in our business inbox for as long as needed to address the request, maintain appropriate business records, or meet legal obligations. Hosting and email-provider logs follow those providers' settings. We use reasonable safeguards, but no internet transmission or storage system can be guaranteed completely secure.</p>
+      <h3>Your choices and rights</h3>
+      <p>You may request access, correction, or deletion where applicable, withdraw optional consent, or ask a privacy question. Rights vary by location and law. We will verify requests as reasonably necessary.</p>
+      <h3>Children</h3>
+      <p>This business website is not directed to children under 13, and we do not knowingly collect their personal information.</p>
+      <h3>Contact</h3>
+      <p>Use the <a href="feedback.html?topic=privacy">feedback page</a> and select “Privacy request.” Public contact details are intentionally not displayed on this website.</p>
+      <p>This notice may be updated as the website, vendors, or legal requirements change. Material changes will be reflected by a new effective date.</p>
+    </div>
+  </dialog>
+
+  <dialog id="terms-dialog" aria-labelledby="terms-title">
+    <div class="dialog-head"><h2 id="terms-title">Website terms</h2><button class="close-dialog" type="button" aria-label="Close website terms">×</button></div>
+    <div class="dialog-body">
+      <p class="effective">Last revised October 3, 2026 · <a href="legal.html#terms">Standalone terms</a></p>
+      <p>By using this website, you agree to these terms. If you do not agree, please stop using the site.</p>
+      <h3>Informational use</h3>
+      <p>The site provides general information about Key Player Group LLC. Content is not legal, financial, procurement, cybersecurity, or other professional advice and does not create a client, partner, employment, or government-contractor relationship.</p>
+      <h3>No guarantees</h3>
+      <p>We aim for accurate information but do not guarantee that all content is complete, current, error-free, or suitable for a particular purpose. Capabilities, service areas, registrations, and certifications may change.</p>
+      <h3>No government endorsement</h3>
+      <p>Key Player Group LLC is a private company. Military service references are factual biographical statements only. No government agency or military branch sponsors, approves, or endorses this website or company.</p>
+      <h3>Intellectual property</h3>
+      <p>The KPG name, original site design, text, and custom orbital mark belong to Key Player Group LLC or are used with permission. The original orbital mark is not an official military seal, emblem, insignia, or service mark.</p>
+      <h3>Acceptable use</h3>
+      <p>Do not misuse the site, interfere with its operation, attempt unauthorized access, introduce malicious code, scrape it in a manner that disrupts service, or falsely represent an affiliation with the company.</p>
+      <h3>External services</h3>
+      <p>Links to external websites are provided for convenience. Those services have their own terms and privacy practices.</p>
+      <h3>Liability</h3>
+      <p>To the maximum extent permitted by applicable law, the site is provided “as is,” and Key Player Group LLC is not liable for indirect, incidental, special, or consequential loss arising from website use. Rights that cannot legally be waived remain unaffected.</p>
+      <h3>Contact</h3>
+      <p>Questions may be submitted through the <a href="feedback.html?topic=terms">feedback page</a>.</p>
+    </div>
+  </dialog>
+
+  <dialog id="accessibility-dialog" aria-labelledby="accessibility-title">
+    <div class="dialog-head"><h2 id="accessibility-title">Accessibility statement</h2><button class="close-dialog" type="button" aria-label="Close accessibility statement">×</button></div>
+    <div class="dialog-body">
+      <p class="effective">Last revised October 3, 2026 · <a href="legal.html#accessibility">Standalone statement</a></p>
+      <p>Key Player Group LLC wants people with disabilities to be able to use this website. WCAG 2.2 Level AA guides our design and testing, but we do not claim independent certification or that every barrier has been found.</p>
+      <h3>Accessibility features</h3>
+      <ul>
+        <li>Semantic headings and landmarks, a skip link, visible keyboard focus, and keyboard-operable controls.</li>
+        <li>Text alternatives for meaningful graphics and no reliance on color alone.</li>
+        <li>Responsive text and layouts, reduced-motion support, and large interaction targets.</li>
+        <li>Consent choices that are presented without forcing acceptance of optional tracking.</li>
+      </ul>
+      <h3>Feedback and assistance</h3>
+      <p>If you encounter a barrier or need information in another format, use the <a href="feedback.html?topic=accessibility">feedback page</a> and select “Accessibility request.” Please describe the page, the problem, the assistive technology or browser used if comfortable sharing it, and the best way to respond.</p>
+      <p>We will make reasonable efforts to provide the requested information through an accessible alternative and address confirmed barriers.</p>
+    </div>
+  </dialog>
+
+  <dialog id="cookie-dialog" aria-labelledby="cookie-settings-title">
+    <div class="dialog-head"><h2 id="cookie-settings-title">Privacy preferences</h2><button class="close-dialog" type="button" aria-label="Close privacy preferences">×</button></div>
+    <div class="dialog-body">
+      <p>Optional categories are off by default. The website uses browser local storage—not a cookie—to remember your choices. No optional tracking is currently installed. If that changes, we will provide a new notice and choice before enabling it.</p>
+      <div class="preference">
+        <div><label for="necessary-pref">Necessary</label><small>Required for security and remembering privacy choices.</small></div>
+        <input class="switch" id="necessary-pref" type="checkbox" checked disabled aria-describedby="necessary-note"><span id="necessary-note" class="sr-only">Always active</span>
+      </div>
+      <div class="preference">
+        <div><label for="functional-pref">Functional</label><small>Optional display and usability preferences.</small></div>
+        <input class="switch" id="functional-pref" type="checkbox">
+      </div>
+      <div class="preference">
+        <div><label for="analytics-pref">Analytics</label><small>Optional traffic measurement. Not currently active.</small></div>
+        <input class="switch" id="analytics-pref" type="checkbox">
+      </div>
+      <div class="preference">
+        <div><label for="marketing-pref">Marketing</label><small>Optional advertising or cross-site measurement. Not currently active.</small></div>
+        <input class="switch" id="marketing-pref" type="checkbox">
+      </div>
+      <div class="dialog-actions">
+        <button class="choice-btn primary" type="button" id="save-preferences">Save choices</button>
+        <button class="choice-btn" type="button" id="dialog-reject-all">Reject optional</button>
+      </div>
+      <p class="status-message" id="consent-status" role="status" aria-live="polite"></p>
+    </div>
+  </dialog>
+
+  <script>
+    (() => {
+      const logo = document.querySelector('.insignia');
+      const motionToggle = document.getElementById('logo-motion-toggle');
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      let manuallyPaused = false;
+      function updateLogoMotion() {
+        if (reducedMotion.matches) {
+          logo.removeAttribute('data-motion');
+          motionToggle.hidden = true;
+          return;
+        }
+        logo.dataset.motion = manuallyPaused ? 'paused' : 'playing';
+        motionToggle.textContent = manuallyPaused ? 'Play logo motion' : 'Pause logo motion';
+        motionToggle.hidden = false;
+      }
+      motionToggle.addEventListener('click', () => {
+        manuallyPaused = !manuallyPaused;
+        updateLogoMotion();
+      });
+      reducedMotion.addEventListener('change', updateLogoMotion);
+      updateLogoMotion();
+
+      const revealItems = document.querySelectorAll('[data-reveal]');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealItems.forEach((el) => observer.observe(el));
+      } else {
+        revealItems.forEach((el) => el.classList.add('visible'));
+      }
+
+      const missionProfiles = {
+        government: {
+          code: 'Active profile / Government',
+          title: 'Readiness before rhetoric.',
+          body: 'Organized vendor documentation, proposal coordination, responsive communication, and a clear chain of accountability for buyers and prime contractors.'
+        },
+        commercial: {
+          code: 'Active profile / Commercial',
+          title: 'Direct support. Visible ownership.',
+          body: 'Defined project support for organizations that want fast communication, disciplined follow-through, and a named executive responsible for the result.'
+        },
+        technology: {
+          code: 'Active profile / Technology',
+          title: 'Move quickly. Document clearly.',
+          body: 'Practical coordination for technology-driven work where speed matters, requirements change, and security, documentation, and human accountability still count.'
+        }
+      };
+
+      const tabs = Array.from(document.querySelectorAll('.console-tab'));
+      const readout = document.getElementById('mission-readout');
+      function selectMission(tab, moveFocus = false) {
+        const profile = missionProfiles[tab.dataset.mission];
+        tabs.forEach((item) => {
+          item.setAttribute('aria-selected', String(item === tab));
+          item.tabIndex = item === tab ? 0 : -1;
+        });
+        readout.setAttribute('aria-labelledby', tab.id);
+        readout.innerHTML = `<span class="console-code">${profile.code}</span><h3>${profile.title}</h3><p>${profile.body}</p>`;
+        if (moveFocus) tab.focus();
+      }
+      tabs.forEach((tab, index) => {
+        tab.addEventListener('click', () => selectMission(tab));
+        tab.addEventListener('keydown', (event) => {
+          if (!['ArrowRight', 'ArrowLeft', 'ArrowDown', 'ArrowUp', 'Home', 'End'].includes(event.key)) return;
+          event.preventDefault();
+          let next = index;
+          if (event.key === 'Home') next = 0;
+          else if (event.key === 'End') next = tabs.length - 1;
+          else if (event.key === 'ArrowRight' || event.key === 'ArrowDown') next = (index + 1) % tabs.length;
+          else next = (index - 1 + tabs.length) % tabs.length;
+          selectMission(tabs[next], true);
+        });
+      });
+
+      const dialogs = Array.from(document.querySelectorAll('dialog'));
+      document.querySelectorAll('[data-open-dialog]').forEach((control) => {
+        control.addEventListener('click', (event) => {
+          event.preventDefault();
+          const dialog = document.getElementById(control.dataset.openDialog);
+          if (dialog && !dialog.open) dialog.showModal();
+        });
+      });
+      dialogs.forEach((dialog) => {
+        dialog.querySelector('.close-dialog')?.addEventListener('click', () => dialog.close());
+        dialog.addEventListener('click', (event) => {
+          if (event.target === dialog) dialog.close();
+        });
+      });
+
+      const hashDialogs = {
+        '#privacy': 'privacy-dialog',
+        '#terms': 'terms-dialog',
+        '#accessibility': 'accessibility-dialog',
+        '#cookies': 'cookie-dialog'
+      };
+      function openHashDialog() {
+        const id = hashDialogs[location.hash];
+        const dialog = id ? document.getElementById(id) : null;
+        if (dialog && !dialog.open) dialog.showModal();
+      }
+      window.addEventListener('hashchange', openHashDialog);
+      openHashDialog();
+
+      const consentKey = 'kpg_privacy_preferences_v1';
+      const banner = document.getElementById('cookie-banner');
+      const cookieDialog = document.getElementById('cookie-dialog');
+      const functional = document.getElementById('functional-pref');
+      const analytics = document.getElementById('analytics-pref');
+      const marketing = document.getElementById('marketing-pref');
+      const consentStatus = document.getElementById('consent-status');
+      const gpcEnabled = navigator.globalPrivacyControl === true;
+
+      function readPreferences() {
+        try {
+          const raw = localStorage.getItem(consentKey);
+          return raw ? JSON.parse(raw) : null;
+        } catch (_) {
+          return null;
+        }
+      }
+
+      function writePreferences(next, message = 'Privacy choices saved.') {
+        const preferences = {
+          necessary: true,
+          functional: Boolean(next.functional),
+          analytics: Boolean(next.analytics),
+          marketing: gpcEnabled ? false : Boolean(next.marketing),
+          globalPrivacyControl: gpcEnabled,
+          version: 1,
+          savedAt: new Date().toISOString()
+        };
+        try { localStorage.setItem(consentKey, JSON.stringify(preferences)); } catch (_) {}
+        applyPreferences(preferences);
+        banner.hidden = true;
+        consentStatus.textContent = message;
+        window.dispatchEvent(new CustomEvent('kpg:privacy-preferences', { detail: preferences }));
+        return preferences;
+      }
+
+      function applyPreferences(preferences) {
+        document.documentElement.dataset.functionalConsent = String(Boolean(preferences.functional));
+        document.documentElement.dataset.analyticsConsent = String(Boolean(preferences.analytics));
+        document.documentElement.dataset.marketingConsent = String(Boolean(preferences.marketing));
+        functional.checked = Boolean(preferences.functional);
+        analytics.checked = Boolean(preferences.analytics);
+        marketing.checked = Boolean(preferences.marketing);
+        marketing.disabled = gpcEnabled;
+        if (gpcEnabled) marketing.closest('.preference').querySelector('small').textContent = 'Disabled because your browser sent a Global Privacy Control signal.';
+      }
+
+      const saved = readPreferences();
+      if (saved) applyPreferences(saved);
+      else {
+        applyPreferences({ functional: false, analytics: false, marketing: false });
+        banner.hidden = false;
+      }
+
+      document.getElementById('accept-all').addEventListener('click', () => writePreferences({ functional: true, analytics: true, marketing: true }, gpcEnabled ? 'Optional choices saved. Marketing remains off because Global Privacy Control is enabled.' : 'Optional choices accepted.'));
+      document.getElementById('reject-all').addEventListener('click', () => writePreferences({ functional: false, analytics: false, marketing: false }, 'Optional categories rejected.'));
+      document.getElementById('save-preferences').addEventListener('click', () => {
+        writePreferences({ functional: functional.checked, analytics: analytics.checked, marketing: marketing.checked });
+        setTimeout(() => cookieDialog.close(), 250);
+      });
+      document.getElementById('dialog-reject-all').addEventListener('click', () => {
+        writePreferences({ functional: false, analytics: false, marketing: false }, 'Optional categories rejected.');
+        setTimeout(() => cookieDialog.close(), 250);
+      });
+      document.getElementById('do-not-sell').addEventListener('click', (event) => {
+        event.preventDefault();
+        writePreferences({ functional: false, analytics: false, marketing: false }, 'Sale, sharing, targeted advertising, and optional tracking preferences are off.');
+        if (!cookieDialog.open) cookieDialog.showModal();
+      });
+    })();
+  </script>
 </body>
 </html>

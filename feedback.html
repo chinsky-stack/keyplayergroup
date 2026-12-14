@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feedback | Key Player Group</title>
+  <meta name="description" content="Submit feedback, mission inquiries, accessibility requests, and privacy requests to Key Player Group LLC.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://keyplayergroup.com/feedback.html">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Key Player Group">
+  <meta property="og:title" content="Feedback | Key Player Group">
+  <meta property="og:description" content="Submit feedback, mission inquiries, accessibility requests, and privacy requests to Key Player Group LLC.">
+  <meta property="og:url" content="https://keyplayergroup.com/feedback.html">
+  <meta property="og:image" content="https://keyplayergroup.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Key Player Group — Mission-ready. People-first.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Feedback | Key Player Group">
+  <meta name="twitter:description" content="Submit feedback, mission inquiries, accessibility requests, and privacy requests to Key Player Group LLC.">
+  <meta name="twitter:image" content="https://keyplayergroup.com/og-image.png">
+  <meta name="theme-color" content="#10150f">
+  <style>
+    :root { --night:#0b0e0b; --panel:#121812; --ink:#f2efe5; --muted:#bac2b3; --field:#8fa66d; --sand:#d5c59b; --signal:#f29b38; --line:rgba(213,197,155,.2); }
+    * { box-sizing:border-box; }
+    html { color-scheme:dark; }
+    body { margin:0; background:var(--night); color:var(--ink); font:17px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    body::before { content:""; position:fixed; inset:0; z-index:-1; opacity:.25; background-image:linear-gradient(rgba(143,166,109,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(143,166,109,.07) 1px,transparent 1px); background-size:44px 44px; }
+    a { color:var(--sand); }
+    :focus-visible { outline:3px solid #ffbf69; outline-offset:4px; }
+    .skip-link { position:fixed; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0; }
+    .skip-link:focus { left:16px; top:16px; z-index:100; width:auto; height:auto; margin:0; padding:12px 16px; overflow:visible; clip:auto; background:#fff; color:#000; font-weight:800; }
+    .shell { width:min(980px,calc(100% - 40px)); margin:auto; }
+    header { border-bottom:1px solid var(--line); background:rgba(11,14,11,.94); }
+    .nav { min-height:76px; display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    .brand { color:var(--ink); text-decoration:none; font-weight:900; letter-spacing:.15em; text-transform:uppercase; }
+    .back { min-height:44px; display:inline-flex; align-items:center; padding:0 14px; border:1px solid var(--field); text-decoration:none; font-size:13px; font-weight:800; }
+    main { padding:70px 0 100px; }
+    .eyebrow { color:var(--field); font-size:12px; font-weight:800; letter-spacing:.18em; text-transform:uppercase; }
+    h1 { margin:8px 0 16px; max-width:760px; font:900 clamp(52px,9vw,92px)/1 "Arial Narrow",Arial,sans-serif; text-transform:uppercase; letter-spacing:-.02em; }
+    .lede { max-width:720px; color:#d3d9cf; font-size:20px; }
+    .notice { margin:30px 0; padding:18px 20px; border-left:4px solid var(--signal); background:rgba(242,155,56,.08); }
+    .notice strong { display:block; margin-bottom:4px; }
+    form { margin-top:32px; padding:clamp(22px,5vw,42px); border:1px solid var(--line); background:rgba(18,24,18,.97); }
+    .grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    .field { display:grid; gap:7px; }
+    .field.full { grid-column:1/-1; }
+    label, legend { font-weight:800; }
+    .optional { color:var(--muted); font-size:13px; font-weight:500; }
+    input, select, textarea { width:100%; min-height:50px; border:1px solid #66725f; border-radius:0; padding:11px 12px; background:#0e130e; color:var(--ink); font:inherit; }
+    textarea { min-height:190px; resize:vertical; }
+    input[aria-invalid="true"],select[aria-invalid="true"],textarea[aria-invalid="true"] { border-color:#ff9b8f; }
+    .help { margin:0; color:var(--muted); font-size:14px; }
+    .captcha { margin-top:24px; padding:20px; border:1px solid var(--field); background:#0e130e; }
+    .captcha-row { display:flex; align-items:end; gap:12px; flex-wrap:wrap; }
+    .captcha-question { min-width:180px; font-size:22px; font-weight:900; }
+    .captcha input { max-width:160px; }
+    button { min-height:48px; padding:0 16px; border:1px solid var(--sand); background:transparent; color:var(--ink); font:inherit; font-weight:800; cursor:pointer; }
+    button.primary { background:var(--sand); color:var(--night); }
+    button:hover { box-shadow:4px 4px 0 #4e5f3f; }
+    .consent { display:grid; grid-template-columns:auto 1fr; gap:10px; align-items:start; margin-top:24px; }
+    .consent input { width:22px; min-height:22px; margin-top:3px; accent-color:var(--field); }
+    .form-actions { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin-top:26px; }
+    .status { min-height:26px; margin-top:16px; font-weight:800; }
+    .status.error { color:#ffb0a8; }
+    .status.success { color:#a9d482; }
+    .honeypot { position:absolute; left:-10000px; width:1px; height:1px; overflow:hidden; }
+    footer { border-top:1px solid var(--line); padding:30px 0 44px; color:var(--muted); font-size:13px; }
+    .footer { display:flex; flex-wrap:wrap; gap:16px 26px; }
+    @media(max-width:700px){ .grid{grid-template-columns:1fr}.field.full{grid-column:auto}.form-actions button{width:100%}.nav{align-items:flex-start;padding:16px 0;flex-direction:column}.back{width:100%;justify-content:center} }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#feedback-form">Skip to feedback form</a>
+  <header>
+    <div class="shell nav">
+      <a class="brand" href="index.html">Key Player Group</a>
+      <a class="back" href="index.html">← Return to main site</a>
+    </div>
+  </header>
+
+  <main class="shell">
+    <p class="eyebrow">Public inquiries / KPG-Feedback</p>
+    <h1>Make the mission better.</h1>
+    <p class="lede">Share a project inquiry, teaming idea, correction, accessibility request, privacy request, or general feedback when the feedback service is available.</p>
+
+    <p class="notice" id="service-unavailable" role="alert" hidden>The feedback service is temporarily unavailable. No messages can be submitted through this page right now.</p>
+
+    <div class="notice" role="note">
+      <strong>Do not submit sensitive or restricted information.</strong>
+      Do not include classified information, controlled unclassified information, export-controlled material, source-selection information, passwords, financial account data, Social Security numbers, medical information, or confidential third-party material.
+    </div>
+
+    <form id="feedback-form" action="/api/feedback" method="post" novalidate>
+      <div class="honeypot" aria-hidden="true">
+        <label for="company-website">Leave this field blank</label>
+        <input id="company-website" name="company_website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <input type="hidden" id="challenge-token" name="challenge_token">
+
+      <div class="grid">
+        <div class="field">
+          <label for="name">Name or alias <span class="optional">(optional)</span></label>
+          <input id="name" name="name" type="text" maxlength="100" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="reply">Reply email <span class="optional">(optional)</span></label>
+          <input id="reply" name="reply_email" type="email" maxlength="254" autocomplete="email" aria-describedby="reply-help">
+          <p class="help" id="reply-help">Provide this only if you want a response.</p>
+        </div>
+        <div class="field">
+          <label for="organization">Organization <span class="optional">(optional)</span></label>
+          <input id="organization" name="organization" type="text" maxlength="160" autocomplete="organization">
+        </div>
+        <div class="field">
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic" required>
+            <option value="">Select a topic</option>
+            <option value="mission">Mission or project inquiry</option>
+            <option value="teaming">Teaming or partnership</option>
+            <option value="technology">Technology or AI</option>
+            <option value="government">Government contracting</option>
+            <option value="accessibility">Accessibility request</option>
+            <option value="privacy">Privacy request</option>
+            <option value="terms">Website terms</option>
+            <option value="correction">Correction</option>
+            <option value="general">General feedback</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" maxlength="4000" required aria-describedby="message-help"></textarea>
+          <p class="help" id="message-help">Maximum 4,000 characters. Do not include sensitive or restricted information.</p>
+        </div>
+      </div>
+
+      <fieldset class="captcha">
+        <legend>Human verification</legend>
+        <p class="help">A short, text-based question helps reduce automated spam. Use “New challenge” to get another question.</p>
+        <div class="captcha-row">
+          <div class="captcha-question" id="captcha-question" aria-live="polite">Loading question…</div>
+          <div class="field">
+            <label for="captcha-answer">Answer to the question above</label>
+            <input id="captcha-answer" name="captcha_answer" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="3" required autocomplete="off" aria-describedby="captcha-question">
+          </div>
+          <button type="button" id="new-challenge">New challenge</button>
+        </div>
+      </fieldset>
+
+      <div class="consent">
+        <input id="feedback-consent" name="feedback_consent" type="checkbox" required>
+        <label for="feedback-consent">I have read the <a href="legal.html#privacy">privacy notice</a> and understand that my submission will be processed to review and respond to this request. I have not included sensitive or restricted information.</label>
+      </div>
+
+      <div class="form-actions">
+        <button class="primary" type="submit" id="submit-feedback">Submit feedback</button>
+        <button type="reset">Clear form</button>
+      </div>
+      <p class="status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer>
+    <div class="shell footer">
+      <span>© 2026 Key Player Group LLC</span>
+      <a href="legal.html#privacy">Privacy</a>
+      <a href="legal.html#accessibility">Accessibility</a>
+      <a href="legal.html#terms">Terms</a>
+      <span>Florida · Alaska · Ohio</span>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const form = document.getElementById('feedback-form');
+      const status = document.getElementById('form-status');
+      const question = document.getElementById('captcha-question');
+      const answer = document.getElementById('captcha-answer');
+      const challengeToken = document.getElementById('challenge-token');
+      const submitButton = document.getElementById('submit-feedback');
+      const unavailableNotice = document.getElementById('service-unavailable');
+
+      async function newChallenge() {
+        submitButton.disabled = true;
+        challengeToken.value = '';
+        answer.value = '';
+        answer.removeAttribute('aria-invalid');
+        question.textContent = 'Loading question…';
+        try {
+          const response = await fetch('/api/challenge', { cache: 'no-store', credentials: 'same-origin' });
+          if (!response.ok) throw new Error('Challenge service unavailable');
+          const challenge = await response.json();
+          if (!challenge.question || !challenge.token) throw new Error('Invalid challenge');
+          question.textContent = challenge.question;
+          challengeToken.value = challenge.token;
+          submitButton.disabled = false;
+          unavailableNotice.hidden = true;
+        } catch (_) {
+          question.textContent = 'Verification is temporarily unavailable.';
+          unavailableNotice.hidden = false;
+          setStatus('The feedback service is unavailable. No submission has been sent.', 'error');
+        }
+      }
+
+      function setStatus(message, type = '') {
+        status.textContent = message;
+        status.className = `status ${type}`;
+        status.setAttribute('role', type === 'error' ? 'alert' : 'status');
+      }
+
+      const requestedTopic = new URLSearchParams(location.search).get('topic');
+      if (requestedTopic && Array.from(document.getElementById('topic').options).some((option) => option.value === requestedTopic)) {
+        document.getElementById('topic').value = requestedTopic;
+      }
+
+      document.getElementById('new-challenge').addEventListener('click', async () => {
+        await newChallenge();
+        if (challengeToken.value) answer.focus();
+      });
+
+      form.addEventListener('reset', () => {
+        setTimeout(() => { newChallenge(); }, 0);
+      });
+      form.querySelector('button[type="reset"]').addEventListener('click', () => setStatus(''));
+
+      form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        setStatus('');
+        form.querySelectorAll('[aria-invalid="true"]').forEach((el) => el.removeAttribute('aria-invalid'));
+
+        if (!form.checkValidity()) {
+          const invalid = form.querySelector(':invalid');
+          invalid?.setAttribute('aria-invalid', 'true');
+          invalid?.focus();
+          setStatus('Please complete the required fields.', 'error');
+          return;
+        }
+        if (document.getElementById('company-website').value) {
+          setStatus('The submission could not be verified.', 'error');
+          return;
+        }
+        if (!challengeToken.value) {
+          setStatus('Verification is unavailable. Please try a new question later.', 'error');
+          return;
+        }
+
+        submitButton.disabled = true;
+        submitButton.textContent = 'Submitting…';
+        const payload = Object.fromEntries(new FormData(form).entries());
+        payload.page = location.pathname;
+
+        try {
+          const response = await fetch(form.action, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify(payload),
+            credentials: 'same-origin'
+          });
+          if (!response.ok) {
+            if (response.status === 400) {
+              answer.setAttribute('aria-invalid', 'true');
+              answer.focus();
+              await newChallenge();
+              throw new Error('Verification failed. Please answer the new question and try again.');
+            }
+            throw new Error('The feedback service is temporarily unavailable. No submission was sent.');
+          }
+          form.reset();
+          setStatus('Thank you. Your feedback was submitted for review.', 'success');
+        } catch (error) {
+          setStatus(error.message || 'The feedback service is temporarily unavailable. No submission was sent.', 'error');
+        } finally {
+          submitButton.disabled = !challengeToken.value;
+          submitButton.textContent = 'Submit feedback';
+        }
+      });
+
+      newChallenge();
+    })();
+  </script>
+</body>
+</html>
