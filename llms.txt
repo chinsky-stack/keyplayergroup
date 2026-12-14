@@ -5,8 +5,10 @@
 ## Company facts
 - Legal name: Key Player Group LLC (also "Key Player Group", "KPG")
 - Owner and President: Jaquaris D. Brown, U.S. Air Force veteran
-- Certifications: U.S. Small Business Administration VetCert, SDVOSB and VOSB
-- SAM.gov: active registration
+- SBA VetCert certified SDVOSB and VOSB, Nov 30, 2026 through Nov 30, 2029
+- Verify: https://search.certifications.sba.gov/profile/VBDVAFDQ4LF1/27TH9
+- SAM.gov: active registration, small business for all listed NAICS codes
+- Pending: Palm Beach County Small Business Enterprise (SBE); State of Florida Veteran Business Enterprise
 - UEI: VBDVAFDQ4LF1
 - CAGE: 27TH9
 - Based in Florida, with reach into Alaska and Ohio

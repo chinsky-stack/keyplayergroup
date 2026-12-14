@@ -38,7 +38,7 @@
    ],
    "url": "https://keyplayergroup.com/",
    "logo": "https://keyplayergroup.com/icon-512.png",
-   "description": "Key Player Group LLC is an SBA-certified Service-Disabled Veteran-Owned Small Business (SDVOSB) and Veteran-Owned Small Business (VOSB) owned by U.S. Air Force veteran Jaquaris D. Brown. It teams with prime contractors as a subcontractor, helping them meet small business, VOSB and SDVOSB subcontracting goals.",
+   "description": "Key Player Group LLC is a U.S. Small Business Administration (SBA) VetCert certified Service-Disabled Veteran-Owned Small Business (SDVOSB) and Veteran-Owned Small Business (VOSB), certified November 30, 2026, owned by U.S. Air Force veteran Jaquaris D. Brown. It is registered in SAM.gov as a small business and teams with prime contractors as a subcontractor, helping them meet small business, VOSB and SDVOSB subcontracting goals. Palm Beach County SBE and State of Florida Veteran Business Enterprise certifications are pending.",
    "email": "jaquarisbrown@gmail.com",
    "telephone": "+1-954-297-9131",
    "founder": {
@@ -72,7 +72,10 @@
      "recognizedBy": {
       "@type": "GovernmentOrganization",
       "name": "U.S. Small Business Administration"
-     }
+     },
+     "dateCreated": "2026-11-30",
+     "expires": "2029-11-30",
+     "url": "https://search.certifications.sba.gov/profile/VBDVAFDQ4LF1/27TH9"
     },
     {
      "@type": "EducationalOccupationalCredential",
@@ -80,7 +83,10 @@
      "recognizedBy": {
       "@type": "GovernmentOrganization",
       "name": "U.S. Small Business Administration"
-     }
+     },
+     "dateCreated": "2026-11-30",
+     "expires": "2029-11-30",
+     "url": "https://search.certifications.sba.gov/profile/VBDVAFDQ4LF1/27TH9"
     }
    ],
    "knowsAbout": [
@@ -101,6 +107,9 @@
      "url": "https://wa.me/19542979131",
      "availableLanguage": "English"
     }
+   ],
+   "sameAs": [
+    "https://search.certifications.sba.gov/profile/VBDVAFDQ4LF1/27TH9"
    ]
   },
   {
@@ -138,7 +147,7 @@
      "name": "Is Key Player Group a service-disabled veteran-owned small business?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Key Player Group LLC is certified by the U.S. Small Business Administration (VetCert) as a Service-Disabled Veteran-Owned Small Business (SDVOSB) and a Veteran-Owned Small Business (VOSB)."
+      "text": "Yes. Key Player Group LLC is certified by the U.S. Small Business Administration (SBA VetCert) as a Service-Disabled Veteran-Owned Small Business (SDVOSB) and a Veteran-Owned Small Business (VOSB), effective November 30, 2026 through November 30, 2029. The certifications can be checked on SBA's Small Business Search. Palm Beach County SBE and State of Florida Veteran Business Enterprise certifications are pending."
      }
     },
     {
@@ -401,6 +410,19 @@
     .contact-lines { margin-top: 18px; color: var(--muted); font-size: 15px; }
     .contact-lines a { color: var(--sand); }
 
+    .cert-strip { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)) minmax(0,1.1fr); gap: 14px; margin: 0 0 30px; }
+    .cert { position: relative; padding: 20px 20px 18px 74px; border: 1px solid var(--sand); background: linear-gradient(135deg, rgba(213,197,155,.14), rgba(213,197,155,.03)); }
+    .cert .seal { position: absolute; left: 18px; top: 20px; width: 42px; height: 42px; border-radius: 50%; border: 2px solid var(--sand); display: grid; place-items: center; color: var(--sand); font-weight: 900; font-size: 20px; box-shadow: inset 0 0 0 4px rgba(213,197,155,.15); }
+    .cert .lbl { display: block; color: var(--field); font-size: 11px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    .cert strong { display: block; margin: 4px 0 6px; font-size: 19px; line-height: 1.2; color: var(--ink); }
+    .cert small { color: var(--muted); font-size: 13px; }
+    .cert.pending { border-style: dashed; border-color: var(--field-dark); background: var(--panel); padding-left: 20px; }
+    .cert.pending ul { margin: 8px 0 0; padding: 0; list-style: none; }
+    .cert.pending li { display: flex; justify-content: space-between; gap: 10px; padding: 6px 0; border-top: 1px solid var(--line); font-size: 14px; color: #d1d7cc; }
+    .cert.pending li span { color: var(--signal); font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; }
+    .verify-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .verify-links a { min-height: 40px; display: inline-flex; align-items: center; padding: 0 12px; border: 1px solid var(--field-dark); color: var(--sand); text-decoration: none; font-size: 12px; font-weight: 800; }
+    .verify-links a:hover { border-color: var(--sand); }
     .faq-list { display: grid; gap: 10px; max-width: 980px; }
     .faq-item { border: 1px solid var(--line); background: var(--panel); }
     .faq-item summary { cursor: pointer; padding: 18px 22px; font-weight: 800; font-size: 18px; list-style: none; }
@@ -498,6 +520,7 @@
       .catalog-grid { grid-template-columns: 1fr; }
       .resource-grid { grid-template-columns: 1fr; }
       .team-lede { margin-top: 0; font-size: 18px; }
+      .cert-strip { grid-template-columns: 1fr; }
     }
 
     @media (max-width: 560px) {
@@ -522,8 +545,8 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="topline" aria-hidden="true">
     <div class="ticker">
-      <span>Veteran-owned</span><span>American-built</span><span>Florida · Alaska · Ohio</span><span>Government + commercial</span><span>Innovation-ready</span>
-      <span>Veteran-owned</span><span>American-built</span><span>Florida · Alaska · Ohio</span><span>Government + commercial</span><span>Innovation-ready</span>
+      <span>SBA-certified SDVOSB</span><span>SBA-certified VOSB</span><span>American-built</span><span>Florida · Alaska · Ohio</span><span>Government + commercial</span><span>Innovation-ready</span>
+      <span>SBA-certified SDVOSB</span><span>SBA-certified VOSB</span><span>American-built</span><span>Florida · Alaska · Ohio</span><span>Government + commercial</span><span>Innovation-ready</span>
     </div>
   </div>
 
@@ -563,7 +586,7 @@
         </div>
         <dl>
           <div class="datum"><dt>Principal</dt><dd>Jaquaris D. Brown<br>President</dd></div>
-          <div class="datum"><dt>Profile</dt><dd>U.S. Air Force veteran<br>Named, accountable leadership</dd></div>
+          <div class="datum"><dt>Certified</dt><dd>SBA SDVOSB + VOSB<br>U.S. Air Force veteran-owned</dd></div>
           <div class="datum"><dt>Company</dt><dd>Key Player Group LLC<br>American-owned / Veteran-led</dd></div>
           <div class="datum"><dt>Reach</dt><dd>Florida · Alaska · Ohio<br>Multi-state mission support</dd></div>
         </dl>
@@ -580,6 +603,16 @@
           </div>
           <p>Large businesses on federal contracts are required to plan for small business subcontracting, with goals for veteran-owned and service-disabled veteran-owned firms. We make that part easy.</p>
         </div>
+        <div class="cert-strip" data-reveal aria-label="Certifications">
+          <div class="cert"><span class="seal" aria-hidden="true">✓</span><span class="lbl">U.S. SBA · VetCert</span><strong>Certified Service-Disabled Veteran-Owned Small Business (SDVOSB)</strong><small>Certified Nov 30, 2026 · through Nov 30, 2029</small></div>
+          <div class="cert"><span class="seal" aria-hidden="true">✓</span><span class="lbl">U.S. SBA · VetCert</span><strong>Certified Veteran-Owned Small Business (VOSB)</strong><small>Certified Nov 30, 2026 · through Nov 30, 2029</small></div>
+          <div class="cert pending"><span class="lbl">Applications in progress</span>
+            <ul>
+              <li>Palm Beach County Small Business Enterprise (SBE) <span>Pending</span></li>
+              <li>State of Florida Veteran Business Enterprise <span>Pending</span></li>
+            </ul>
+          </div>
+        </div>
         <p class="team-lede" data-reveal>Key Player Group LLC is an <strong>SBA-certified Service-Disabled Veteran-Owned Small Business (SDVOSB)</strong>. Work you subcontract to us can count toward your <strong>small business, VOSB and SDVOSB</strong> subcontracting goals.</p>
         <div class="catalog-grid" data-reveal>
           <article class="catalog-card">
@@ -594,12 +627,15 @@
           <article class="catalog-card">
             <h3>Verify us</h3>
             <dl class="cred-list">
-              <div><dt>SBA</dt><dd>VetCert: SDVOSB and VOSB certified</dd></div>
-              <div><dt>SAM.gov</dt><dd>Active registration</dd></div>
+              <div><dt>SBA</dt><dd>VetCert certified SDVOSB and VOSB</dd></div>
+              <div><dt>SAM.gov</dt><dd>Active registration, small business for all listed NAICS codes</dd></div>
               <div><dt>UEI</dt><dd class="code">VBDVAFDQ4LF1</dd></div>
               <div><dt>CAGE</dt><dd class="code">27TH9</dd></div>
               <div><dt>Owner</dt><dd>Jaquaris D. Brown, President, U.S. Air Force veteran</dd></div>
             </dl>
+            <div class="verify-links">
+              <a href="https://search.certifications.sba.gov/profile/VBDVAFDQ4LF1/27TH9" target="_blank" rel="noopener noreferrer">Verify on SBA Small Business Search ↗</a>
+            </div>
           </article>
           <article class="catalog-card">
             <h3>Why primes choose us</h3>
@@ -844,7 +880,7 @@
         </div>
         <div class="faq-list" data-reveal>
           <details class="faq-item"><summary>Who owns Key Player Group?</summary><p>Key Player Group LLC is owned by Jaquaris D. Brown, a U.S. Air Force veteran, who is the company's President.</p></details>
-          <details class="faq-item"><summary>Is Key Player Group a service-disabled veteran-owned small business?</summary><p>Yes. Key Player Group LLC is certified by the U.S. Small Business Administration (VetCert) as a Service-Disabled Veteran-Owned Small Business (SDVOSB) and a Veteran-Owned Small Business (VOSB).</p></details>
+          <details class="faq-item"><summary>Is Key Player Group a service-disabled veteran-owned small business?</summary><p>Yes. Key Player Group LLC is certified by the U.S. Small Business Administration (SBA VetCert) as a Service-Disabled Veteran-Owned Small Business (SDVOSB) and a Veteran-Owned Small Business (VOSB), effective November 30, 2026 through November 30, 2029. The certifications can be checked on SBA's Small Business Search. Palm Beach County SBE and State of Florida Veteran Business Enterprise certifications are pending.</p></details>
           <details class="faq-item"><summary>Can prime contractors count work with Key Player Group toward subcontracting goals?</summary><p>Yes. Work a prime contractor subcontracts to Key Player Group can count toward the small business, VOSB and SDVOSB goals in the prime's subcontracting plan.</p></details>
           <details class="faq-item"><summary>What are Key Player Group's UEI and CAGE codes?</summary><p>UEI VBDVAFDQ4LF1 and CAGE 27TH9. The SAM.gov registration is active.</p></details>
           <details class="faq-item"><summary>How do I contact Key Player Group?</summary><p>Message Jaquaris D. Brown on WhatsApp at (954) 297-9131 or email jaquarisbrown@gmail.com.</p></details>
