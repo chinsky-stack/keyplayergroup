@@ -541,6 +541,7 @@
       .preference { grid-template-columns: 1fr; }
     }
   </style>
+  <script src="tracking.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -927,7 +928,7 @@
 
   <section class="cookie-banner" id="cookie-banner" aria-labelledby="cookie-title" aria-describedby="cookie-description" hidden>
     <h2 id="cookie-title">Your privacy controls</h2>
-    <p id="cookie-description">This site uses local storage for your privacy choices. No optional analytics, advertising, or marketing tracking is currently installed. Saved choices do not authorize future tracking without an updated notice and choice.</p>
+    <p id="cookie-description">With your permission, we use analytics cookies to see how the site is used and advertising tags (such as Google, LinkedIn, Meta and Microsoft) to measure our outreach and show Key Player Group ads on other sites. They stay off unless you accept. <a href="legal.html#privacy">Privacy notice</a></p>
     <div class="cookie-actions">
       <button class="choice-btn primary" type="button" id="accept-all">Accept optional</button>
       <button class="choice-btn" type="button" id="reject-all">Reject optional</button>
@@ -938,20 +939,21 @@
   <dialog id="privacy-dialog" aria-labelledby="privacy-title">
     <div class="dialog-head"><h2 id="privacy-title">Privacy notice</h2><button class="close-dialog" type="button" aria-label="Close privacy notice">×</button></div>
     <div class="dialog-body">
-      <p class="effective">Last revised October 3, 2026 · <a href="legal.html#privacy">Full standalone notice</a></p>
+      <p class="effective">Last revised December 14, 2026 · <a href="legal.html#privacy">Full standalone notice</a></p>
       <p>Key Player Group LLC respects your privacy. This notice explains the information that may be processed when you use this website or contact us.</p>
       <h3>Information processed</h3>
       <ul>
         <li><strong>Information you provide:</strong> If you use the feedback page, we receive the form fields you choose to submit, which may include a name or alias, optional reply address, organization, topic, and message.</li>
         <li><strong>Basic technical records:</strong> The feedback service processes the source IP address, submission time, and page address for delivery and abuse prevention. Our hosting provider may process IP address, browser type, device information, timestamps, requested pages, and security logs.</li>
         <li><strong>Privacy preferences:</strong> This site stores your cookie-category choices in your browser's local storage.</li>
+        <li><strong>Analytics and advertising, only if you allow them:</strong> pages visited, clicks and scrolling, the site or ad you came from, device and browser type, approximate location from your IP address, and whether you tapped to message, email or send the feedback form. What you type into a form is not sent to these tools.</li>
       </ul>
       <h3>How information is used</h3>
       <p>We use information to respond to inquiries, operate and secure the website, prevent abuse, maintain business records, and comply with applicable law. When active, the feedback service sends the submitted fields through Resend, an email-delivery provider, to our business inbox. The source IP is used for abuse checks but is not included in the email message.</p>
       <h3>Cookies and tracking</h3>
-      <p>This website does not currently load advertising trackers, analytics trackers, social-media pixels, or third-party web fonts. Optional categories remain off by default.</p>
+      <p>Optional categories stay off until you turn them on. <strong>Analytics</strong> uses Google Analytics, Microsoft Clarity (click and scroll recording, with form typing hidden) and Vercel Web Analytics. <strong>Marketing</strong> uses Google Ads, the LinkedIn Insight Tag, the Meta Pixel and Microsoft Advertising to measure our ads and show our ads on other sites and apps. Those companies may combine this with information they already hold, under their own privacy policies. The tools switched on today are listed in Privacy preferences. You can also limit ads in your Google, LinkedIn, Meta and Microsoft account settings, and see how Google uses data from sites that use its services at policies.google.com/technologies/partner-sites.</p>
       <h3>Sale, sharing, and targeted advertising</h3>
-      <p>We do not currently sell personal information or share it for cross-context behavioral advertising. You may use the “Do not sell or share” control at any time; it also disables marketing preferences.</p>
+      <p>We do not sell personal information. If you turn on Marketing, the advertising companies named above receive information about your visit, which some state laws treat as “sharing” for targeted advertising. Marketing stays off if your browser sends a Global Privacy Control signal. You may use the “Do not sell or share” control at any time; it turns off analytics and marketing.</p>
       <h3>Retention and security</h3>
       <p>Inquiry messages remain in our business inbox for as long as needed to address the request, maintain appropriate business records, or meet legal obligations. Hosting and email-provider logs follow those providers' settings. We use reasonable safeguards, but no internet transmission or storage system can be guaranteed completely secure.</p>
       <h3>Your choices and rights</h3>
@@ -967,7 +969,7 @@
   <dialog id="terms-dialog" aria-labelledby="terms-title">
     <div class="dialog-head"><h2 id="terms-title">Website terms</h2><button class="close-dialog" type="button" aria-label="Close website terms">×</button></div>
     <div class="dialog-body">
-      <p class="effective">Last revised October 3, 2026 · <a href="legal.html#terms">Standalone terms</a></p>
+      <p class="effective">Last revised December 14, 2026 · <a href="legal.html#terms">Standalone terms</a></p>
       <p>By using this website, you agree to these terms. If you do not agree, please stop using the site.</p>
       <h3>Informational use</h3>
       <p>The site provides general information about Key Player Group LLC. Content is not legal, financial, procurement, cybersecurity, or other professional advice and does not create a client, partner, employment, or government-contractor relationship.</p>
@@ -991,7 +993,7 @@
   <dialog id="accessibility-dialog" aria-labelledby="accessibility-title">
     <div class="dialog-head"><h2 id="accessibility-title">Accessibility statement</h2><button class="close-dialog" type="button" aria-label="Close accessibility statement">×</button></div>
     <div class="dialog-body">
-      <p class="effective">Last revised October 3, 2026 · <a href="legal.html#accessibility">Standalone statement</a></p>
+      <p class="effective">Last revised December 14, 2026 · <a href="legal.html#accessibility">Standalone statement</a></p>
       <p>Key Player Group LLC wants people with disabilities to be able to use this website. WCAG 2.2 Level AA guides our design and testing, but we do not claim independent certification or that every barrier has been found.</p>
       <h3>Accessibility features</h3>
       <ul>
@@ -1009,7 +1011,7 @@
   <dialog id="cookie-dialog" aria-labelledby="cookie-settings-title">
     <div class="dialog-head"><h2 id="cookie-settings-title">Privacy preferences</h2><button class="close-dialog" type="button" aria-label="Close privacy preferences">×</button></div>
     <div class="dialog-body">
-      <p>Optional categories are off by default. The website uses browser local storage—not a cookie—to remember your choices. No optional tracking is currently installed. If that changes, we will provide a new notice and choice before enabling it.</p>
+      <p>Optional categories are off until you turn them on. Your choice is saved in your browser for 12 months, and you can change it here at any time. Turning a category off stops its tools and deletes the cookies they set.</p>
       <div class="preference">
         <div><label for="necessary-pref">Necessary</label><small>Required for security and remembering privacy choices.</small></div>
         <input class="switch" id="necessary-pref" type="checkbox" checked disabled aria-describedby="necessary-note"><span id="necessary-note" class="sr-only">Always active</span>
@@ -1019,11 +1021,11 @@
         <input class="switch" id="functional-pref" type="checkbox">
       </div>
       <div class="preference">
-        <div><label for="analytics-pref">Analytics</label><small>Optional traffic measurement. Not currently active.</small></div>
+        <div><label for="analytics-pref">Analytics</label><small data-tools="analytics">Visits, pages, clicks and scrolling, and where visitors come from. Anything typed into a form is hidden.</small></div>
         <input class="switch" id="analytics-pref" type="checkbox">
       </div>
       <div class="preference">
-        <div><label for="marketing-pref">Marketing</label><small>Optional advertising or cross-site measurement. Not currently active.</small></div>
+        <div><label for="marketing-pref">Marketing</label><small data-tools="marketing">Lets ad networks measure our ads and show Key Player Group ads to you on other sites and apps.</small></div>
         <input class="switch" id="marketing-pref" type="checkbox">
       </div>
       <div class="dialog-actions">
@@ -1145,7 +1147,8 @@
       window.addEventListener('hashchange', openHashDialog);
       openHashDialog();
 
-      const consentKey = 'kpg_privacy_preferences_v1';
+      const consentKey = 'kpg_privacy_preferences_v2';
+      try { localStorage.removeItem('kpg_privacy_preferences_v1'); } catch (_) {}
       const banner = document.getElementById('cookie-banner');
       const cookieDialog = document.getElementById('cookie-dialog');
       const functional = document.getElementById('functional-pref');
@@ -1170,7 +1173,7 @@
           analytics: Boolean(next.analytics),
           marketing: gpcEnabled ? false : Boolean(next.marketing),
           globalPrivacyControl: gpcEnabled,
-          version: 1,
+          version: 2,
           savedAt: new Date().toISOString()
         };
         try { localStorage.setItem(consentKey, JSON.stringify(preferences)); } catch (_) {}
@@ -1192,6 +1195,11 @@
         if (gpcEnabled) marketing.closest('.preference').querySelector('small').textContent = 'Disabled because your browser sent a Global Privacy Control signal.';
       }
 
+      const tools = window.KPGTrackingTools || {};
+      document.querySelectorAll('[data-tools]').forEach((el) => {
+        const list = tools[el.dataset.tools] || [];
+        el.textContent += list.length ? ' In use: ' + list.join(', ') + '.' : ' Not in use yet.';
+      });
       const saved = readPreferences();
       if (saved) applyPreferences(saved);
       else {
