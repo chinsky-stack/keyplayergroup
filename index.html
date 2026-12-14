@@ -953,7 +953,7 @@
       <h3>Cookies and tracking</h3>
       <p>Optional categories stay off until you turn them on. <strong>Analytics</strong> uses Google Analytics, Microsoft Clarity (click and scroll recording, with form typing hidden) and Vercel Web Analytics. <strong>Marketing</strong> uses Google Ads, the LinkedIn Insight Tag, the Meta Pixel and Microsoft Advertising to measure our ads and show our ads on other sites and apps. Those companies may combine this with information they already hold, under their own privacy policies. The tools switched on today are listed in Privacy preferences. You can also limit ads in your Google, LinkedIn, Meta and Microsoft account settings, and see how Google uses data from sites that use its services at policies.google.com/technologies/partner-sites.</p>
       <h3>Sale, sharing, and targeted advertising</h3>
-      <p>We do not sell personal information. If you turn on Marketing, the advertising companies named above receive information about your visit, which some state laws treat as “sharing” for targeted advertising. Marketing stays off if your browser sends a Global Privacy Control signal. You may use the “Do not sell or share” control at any time; it turns off analytics and marketing.</p>
+      <p>We do not sell personal information. If you turn on Marketing, the advertising companies named above receive information about your visit, which some state laws treat as “sharing” for targeted advertising. Marketing stays off, and the banner does not ask you, if your browser sends a Global Privacy Control or Do Not Track signal. You may use the “Do not sell or share” control at any time; it turns off analytics and marketing.</p>
       <h3>Retention and security</h3>
       <p>Inquiry messages remain in our business inbox for as long as needed to address the request, maintain appropriate business records, or meet legal obligations. Hosting and email-provider logs follow those providers' settings. We use reasonable safeguards, but no internet transmission or storage system can be guaranteed completely secure.</p>
       <h3>Your choices and rights</h3>
@@ -1155,7 +1155,8 @@
       const analytics = document.getElementById('analytics-pref');
       const marketing = document.getElementById('marketing-pref');
       const consentStatus = document.getElementById('consent-status');
-      const gpcEnabled = navigator.globalPrivacyControl === true;
+      const dntOn = (v) => v === '1' || v === 1 || v === 'yes';
+      const gpcEnabled = navigator.globalPrivacyControl === true || dntOn(navigator.doNotTrack) || dntOn(window.doNotTrack);
 
       function readPreferences() {
         try {
@@ -1192,7 +1193,7 @@
         analytics.checked = Boolean(preferences.analytics);
         marketing.checked = Boolean(preferences.marketing);
         marketing.disabled = gpcEnabled;
-        if (gpcEnabled) marketing.closest('.preference').querySelector('small').textContent = 'Disabled because your browser sent a Global Privacy Control signal.';
+        if (gpcEnabled) marketing.closest('.preference').querySelector('small').textContent = 'Off because your browser sends an opt-out signal (Global Privacy Control or Do Not Track).';
       }
 
       const tools = window.KPGTrackingTools || {};
@@ -1204,7 +1205,8 @@
       if (saved) applyPreferences(saved);
       else {
         applyPreferences({ functional: false, analytics: false, marketing: false });
-        banner.hidden = false;
+        /* With an opt-out signal there is nothing to ask: optional tracking stays off and the banner does not show. */
+        banner.hidden = gpcEnabled;
       }
 
       document.getElementById('accept-all').addEventListener('click', () => writePreferences({ functional: true, analytics: true, marketing: true }, gpcEnabled ? 'Optional choices saved. Marketing remains off because Global Privacy Control is enabled.' : 'Optional choices accepted.'));

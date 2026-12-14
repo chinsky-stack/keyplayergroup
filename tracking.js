@@ -209,7 +209,8 @@
     if (off) { setTimeout(function () { location.reload(); }, 50); return; }
     google(); clarity(); vercel(); linkedin(); meta(); uet();
   }
-  var KEY = "kpg_privacy_preferences_v2", gpc = navigator.globalPrivacyControl === true;
+  var KEY = "kpg_privacy_preferences_v2", dnt = function (v) { return v === "1" || v === 1 || v === "yes"; },
+    gpc = navigator.globalPrivacyControl === true || dnt(navigator.doNotTrack) || dnt(w.doNotTrack);
   function saved() {
     try { var p = JSON.parse(localStorage.getItem(KEY)); if (p && p.version === 2) return p; } catch (e) {}
     return {};
